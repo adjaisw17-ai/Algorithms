@@ -4,6 +4,9 @@
 // 1. Start node: The unique vertex with outdeg[u] - indeg[u] == 1. 
 // 2. If none exists (all indeg == outdeg), it's an Eulerian circuit and any vertex with outdeg > 0 can start.
 
+// This question is https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06
+// 2097. Valid Arrangement of Pairs on Leetcode
+
 End node: The unique vertex with indeg[u] - outdeg[u] == 1.
 
 class Solution {
