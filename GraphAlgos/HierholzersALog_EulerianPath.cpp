@@ -7,7 +7,7 @@
 // This question is https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06
 // 2097. Valid Arrangement of Pairs on Leetcode
 
-End node: The unique vertex with indeg[u] - outdeg[u] == 1.
+// End node: The unique vertex with indeg[u] - outdeg[u] == 1.
 
 class Solution {
 public:
